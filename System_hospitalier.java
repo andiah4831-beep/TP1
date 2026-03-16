@@ -1,3 +1,4 @@
+
 package tp_git;
 
 import java.util.ArrayList;
@@ -25,6 +26,7 @@ public class System_hospitalier {
         this.listRequetes = listRequetes;
     }
 
+
     public void recevoirRequete(Requête requete) {
         listRequetes.add(requete);
         String analyse =  analyserRequete(requete);
@@ -34,12 +36,12 @@ public class System_hospitalier {
     }
 
     private String analyserRequete(Requête requête) {
-        
+//Retourne requête analyse        
         return "requête analysée";
     }
 
     private String comparerDonnes() {
-        
+//Compare les données des patients (symptôme, age        
         return "Cluster trouvé";
     }
 
